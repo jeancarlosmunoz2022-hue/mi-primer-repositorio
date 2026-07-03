@@ -2,10 +2,10 @@
 
 ## Datos personales
 
-Nombre: [Escribe tu nombre completo]
-Carrera: [Escribe tu carrera]
-Semestre: [Escribe tu semestre]
-Asignatura: [Escribe la asignatura]
+Nombre: Jean Carlos Muñoz Cevallos 
+Carrera: Tecnologia de la Información 
+Semestre: Quinto Semestre
+Asignatura: Ingenieria de Softwrae II
 
 ## Descripción del proyecto
 
